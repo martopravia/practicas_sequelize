@@ -7,7 +7,7 @@ async function articleSeeders() {
       title: faker.book.title(),
       content: faker.lorem.paragraph(2),
       author: faker.book.author(),
-      userId: faker.number.int({ min: 1, max: 20 }),
+      UserId: faker.number.int({ min: 1, max: 20 }),
     });
   }
   await Article.bulkCreate(articles);
